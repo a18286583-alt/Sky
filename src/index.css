@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --dp-bg: #0e101a;
+  --dp-panel: rgba(13, 15, 25, 0.84);
+  --dp-panel-solid: #121523;
+  --dp-border: rgba(242, 193, 126, 0.24);
+  --dp-accent: #f2b463;
+  --dp-accent-warm: #e87c52;
+  --dp-hud: #6ef5a4;
+  --dp-warn: #f05a4f;
+  --dp-text: #f5efe6;
+  --dp-muted: #9fa4b8;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--dp-bg);
+  color: var(--dp-text);
+  font-family: var(--font-body);
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-hud {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek range sliders for throttle / settings */
+input[type="range"].dp-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.14);
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].dp-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #f2b463;
+  border: 1px solid #fff2dc;
+  cursor: pointer;
+}
+
+input[type="range"].dp-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: #f2b463;
+  border: 1px solid #fff2dc;
+  cursor: pointer;
+}
+
+/* Clean scrollbars inside hangar/mission modals */
+.dp-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.dp-scroll::-webkit-scrollbar-track {
+  background: rgba(14, 16, 26, 0.5);
+}
+
+.dp-scroll::-webkit-scrollbar-thumb {
+  background: rgba(242, 180, 99, 0.35);
+  border-radius: 3px;
+}
+
+.dp-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 180, 99, 0.55);
+}
+
+/* Focus-visible outline for accessibility */
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #f2b463;
+  outline-offset: 2px;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dusk Patrol — Aerial Frontier",
+  "description": "A cinematic 3D flight simulator and aerial combat adventure featuring six detailed aircraft, an expansive open world with forests, mountains, oceans, and airfields, dynamic dusk lighting, intelligent enemy squadrons, and mobile-first touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
